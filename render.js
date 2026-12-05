@@ -46,6 +46,17 @@
     return C.heroVariants[key] || C.heroVariants.B || C.heroVariants.A;
   }
 
+
+  function renderFan() {
+    var el = $('hero-fan');
+    var V = C.teamView;
+    if (!el || !V) return;
+    var rows = (V.rows || []).slice(0, 3).map(function (r) {
+      return '<div class="fan-row"><b>' + esc(r.role) + '</b><span>' + esc(r.how) + '</span></div>';
+    }).join('');
+    el.innerHTML = '<div class="fan-card"><div class="ftop"><b>' + esc(V.title) + '</b><span>' + esc(V.badge) + '</span></div>' + rows + '</div>';
+  }
+
   function renderHeader() {
     var hc = heroCopy();
     var h1 = document.querySelector('.hero h1');
@@ -321,6 +332,7 @@
     }
   }
 
+  renderFan();
   renderHeader();
   renderPlanner();
   renderTeamView();

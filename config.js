@@ -16,7 +16,7 @@ window.QRATA = {
       sub: 'US, India and beyond. An advisor on the judgement.'
     },
     B: {
-      headlineHtml: 'Build and run your team,<br class="br-m"> anywhere.<br class="br-m"><br class="br-d">Our AI agent<br class="br-m"> does the work.<br class="br-m"><br class="br-d">You make the calls.',
+      headlineHtml: 'Build and run your team,<br> anywhere.<br>Our AI agent<br class="br-m"> does the work.<br>You make the calls.',
       headline: 'Build and run your team, anywhere. Our AI agent does the work. You make the calls.',
       sub: 'US, India and beyond. Specialists when you need them. An advisor on the judgement.'
     }
@@ -38,7 +38,7 @@ window.QRATA = {
      endpoint is a placeholder: leave empty so nothing is sent. */
   intel: {
     endpoint: '',
-    source: 'qrata.ai home v10.1',
+    source: 'qrata.ai home v11',
     promise: 'Role mix, where to build, pay ranges, time to build.',
     briefLabel: 'Team or roles',
     briefPlaceholder: 'Roles, or a short brief for the team',
