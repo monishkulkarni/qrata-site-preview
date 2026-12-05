@@ -18,6 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Decode wordmarks
+        run: |
+          base64 -d assets/logo-navy.png.b64 > assets/logo-navy.png
+          base64 -d assets/logo-white.png.b64 > assets/logo-white.png
+          rm -f assets/logo-navy.png.b64 assets/logo-white.png.b64
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
